@@ -1,0 +1,44 @@
+name: Build Enot Playground and Deploy
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup Emscripten
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: latest
+
+      - name: Configure CMake
+        run: emcmake cmake -B build-wasm -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build project
+        run: cmake --build build-wasm -j $(nproc)
+
+      - name: Install Wasm runtime to playground
+        run: cmake --install build-wasm
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload playground artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './playground'
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4

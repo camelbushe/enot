@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'Nunito';
+    src: url(../fonts/Nunito-Regular.woff2);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url(../fonts/Nunito-Medium.woff2);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'CascadiaMono';
+    src: url(../fonts/CascadiaMono-Regular.woff2);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'IBMPixelMono';
+    src: url(../fonts/IBMPlexMono-Regular.woff2);
+    font-weight: 400;
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Enot playground
+    </title>
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/fonts.css">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+
+<body class="no-scrollbar">
+    <header class="header">
+        <div class="header__logo">
+            <svg xmlns="http://w3.org" viewBox="0 0 500 420" width="50" height="50">
+                <path fill="#ffffff" fill-rule="evenodd"
+                    d="M 250,92 C 278,92 302,98 320,106 C 348,84 378,56 394,58 C 412,60 416,96 404,132 C 396,154 382,172 368,184 C 392,208 412,232 428,248 C 438,258 438,270 426,282 C 414,294 402,302 394,306 C 402,316 396,328 380,342 C 346,370 302,388 250,388 C 198,388 154,370 120,342 C 104,328 98,316 106,306 C 98,302 86,294 74,282 C 62,270 62,258 72,248 C 88,232 108,208 132,184 C 118,172 104,154 96,132 C 84,96 88,60 106,58 C 122,56 152,84 180,106 C 198,98 222,92 250,92 Z M 118,86 C 110,92 112,118 122,138 C 130,152 142,162 150,158 C 158,154 166,136 164,124 C 162,114 134,84 118,86 Z M 382,86 C 390,92 388,118 378,138 C 370,152 358,162 350,158 C 342,154 334,136 336,124 C 338,114 366,84 382,86 Z" />
+            </svg>
+        </div>
+        <div class="header__buttons">
+            <div class="header__secondary-buttons">
+                <button class="button button--secondary" id="stwitch-output">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" xmlns="http://w3.org">
+                        <path d="M16 3l4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16" />
+                    </svg>
+                    <span>Show/hide output</span>
+                </button>
+                <button class="button button--secondary" id="open-arguments-modal">
+                    <svg whdth="17px" height="17px" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2"
+                        stroke-linecap="round" title="Список аргументов">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <span>
+                        CLI arguments
+                    </span>
+                </button>
+            </div>
+            <button class="button" id="run">
+                <svg whdth="17px" height="17px" viewBox="0 0 24 24" fill="#ffffff" stroke="#ffffff" stroke-width="3.5"
+                    stroke-linejoin="round" title="Запуск">
+                    <path d="M7 6l11 6-11 6V6z" />
+                </svg>
+                <span>
+                    Run
+                </span>
+            </button>
+        </div>
+    </header>
+    <main class="editor">
+        <div class="editor__windows">
+            <div class="editor__window">
+                <div class="editor__window-header">
+                    <svg whdth="20px" height="20px" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" title="Исходный код">
+                        <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />
+                    </svg>
+                    <span>
+                        Source
+                    </span>
+                </div>
+                <div class="editor__textarea editor__textarea--source" id="source"></div>
+                <div class="editor__window-footer">
+                    <span>
+                        Line
+                    </span>
+                    <span id="caret-line">
+                        0
+                    </span>
+                    <span>
+                        Column
+                    </span>
+                    <span id="caret-column">
+                        0
+                    </span>
+                </div>
+            </div>
+            <div class="editor__window" id="output-window">
+                <div class="editor__window-header">
+                    <svg whdth="20px" height="20px" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" title="Окно вывода">
+                        <path d="M5 7l5 5-5 5m7 0h7" />
+                    </svg>
+                    <span>
+                        Output
+                    </span>
+                </div>
+                <textarea class="terminal editor__textarea  editor__textarea--output" id="terminal" readonly
+                    spellcheck="false"></textarea>
+                <div class="editor__window-footer">
+                    <span>Exit code: </span>
+                    <span id="exit-code">0</span>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <dialog class="modal" id="arguments-modal">
+        <header class="modal__header">
+            <h2 class="modal__header-title">
+                CLI arguments
+            </h2>
+            <button class="modal__close-button" id="close-arguments-modal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2"
+                    stroke-linecap="round" title="Закрыть">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </header>
+        <div class="modal__body">
+            <p class="description">
+                Specify arguments for runtime
+            </p>
+            <label class="text-input">
+                <span>
+                    Runtime arguments
+                </span>
+                <input class="terminal" id="runtime-arguments" type="text">
+            </label>
+        </div>
+    </dialog>
+</body>
+<script type="module" src="./scripts/runtime/enot-runtime.js"></script>
+<script type="module" src="./scripts/libraries/code-mirror-6.local.js"></script>
+<script type="module" src="./scripts/runner.js"></script>
+<script type="module" src="./scripts/editor.js"></script>
+
+</html>
