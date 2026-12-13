@@ -48,7 +48,7 @@ The `playground` directory contains the source code for the web playground, allo
 ![Editor](images/playground-editor.png)
 ![Cli input](images/playground-cli-arguments.png)
 
-The playground is also available online: [Playground Link](https://camelbushe.github.io/enot/playground/index.html)
+The playground is also available online: [Playground Link](https://camelbushe.github.io/enot/)
 
 ### Building
 Please note that before running the playground, you need to build the `.js` and `.wasm` runtime files.
