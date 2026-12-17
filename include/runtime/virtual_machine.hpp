@@ -25,8 +25,8 @@ private:
 	std::vector<Constant> stack;
 	size_t byte_pointer = 0;
 
-	Constant pop_constant();
 	uint16_t back_bytecode();
+	Constant pop_stack();
 
 	template <typename T>
 	T pop_stack();
@@ -49,7 +49,7 @@ public:
 
 template <typename T>
 T VirtualMachine::pop_stack() {
-	return std::get<T>(pop_constant());
+	return std::get<T>(pop_stack());
 }
 
 template <typename T>

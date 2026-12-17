@@ -1,0 +1,164 @@
+[
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/entrypoints/main.cpp.o -c /home/camelbushe/html/enot/entrypoints/main.cpp",
+  "file": "/home/camelbushe/html/enot/entrypoints/main.cpp",
+  "output": "CMakeFiles/enot.dir/entrypoints/main.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/configuration/traits.cpp.o -c /home/camelbushe/html/enot/src/configuration/traits.cpp",
+  "file": "/home/camelbushe/html/enot/src/configuration/traits.cpp",
+  "output": "CMakeFiles/enot.dir/src/configuration/traits.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/configuration/arguments_manager.cpp.o -c /home/camelbushe/html/enot/src/configuration/arguments_manager.cpp",
+  "file": "/home/camelbushe/html/enot/src/configuration/arguments_manager.cpp",
+  "output": "CMakeFiles/enot.dir/src/configuration/arguments_manager.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/printer.cpp.o -c /home/camelbushe/html/enot/src/printer.cpp",
+  "file": "/home/camelbushe/html/enot/src/printer.cpp",
+  "output": "CMakeFiles/enot.dir/src/printer.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/source_manager.cpp.o -c /home/camelbushe/html/enot/src/source_manager.cpp",
+  "file": "/home/camelbushe/html/enot/src/source_manager.cpp",
+  "output": "CMakeFiles/enot.dir/src/source_manager.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/diagnostic_manager.cpp.o -c /home/camelbushe/html/enot/src/diagnostic_manager.cpp",
+  "file": "/home/camelbushe/html/enot/src/diagnostic_manager.cpp",
+  "output": "CMakeFiles/enot.dir/src/diagnostic_manager.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/lexer.cpp.o -c /home/camelbushe/html/enot/src/runtime/lexer.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/lexer.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/lexer.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/parser/parser.cpp.o -c /home/camelbushe/html/enot/src/runtime/parser/parser.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/parser/parser.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/parser/parser.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/parser/helpers.cpp.o -c /home/camelbushe/html/enot/src/runtime/parser/helpers.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/parser/helpers.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/parser/helpers.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/parser/parsers/program.cpp.o -c /home/camelbushe/html/enot/src/runtime/parser/parsers/program.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/parser/parsers/program.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/parser/parsers/program.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/parser/parsers/expression.cpp.o -c /home/camelbushe/html/enot/src/runtime/parser/parsers/expression.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/parser/parsers/expression.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/parser/parsers/expression.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/parser/parsers/statement.cpp.o -c /home/camelbushe/html/enot/src/runtime/parser/parsers/statement.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/parser/parsers/statement.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/parser/parsers/statement.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/parser/parsers/type.cpp.o -c /home/camelbushe/html/enot/src/runtime/parser/parsers/type.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/parser/parsers/type.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/parser/parsers/type.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/nodes/node.cpp.o -c /home/camelbushe/html/enot/src/runtime/nodes/node.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/nodes/node.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/nodes/node.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/nodes/program.cpp.o -c /home/camelbushe/html/enot/src/runtime/nodes/program.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/nodes/program.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/nodes/program.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/nodes/expression.cpp.o -c /home/camelbushe/html/enot/src/runtime/nodes/expression.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/nodes/expression.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/nodes/expression.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/nodes/statement.cpp.o -c /home/camelbushe/html/enot/src/runtime/nodes/statement.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/nodes/statement.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/nodes/statement.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/nodes/type.cpp.o -c /home/camelbushe/html/enot/src/runtime/nodes/type.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/nodes/type.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/nodes/type.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/type_system/types.cpp.o -c /home/camelbushe/html/enot/src/runtime/type_system/types.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/type_system/types.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/type_system/types.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/type_system/helpers.cpp.o -c /home/camelbushe/html/enot/src/runtime/type_system/helpers.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/type_system/helpers.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/type_system/helpers.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/type_system/traits.cpp.o -c /home/camelbushe/html/enot/src/runtime/type_system/traits.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/type_system/traits.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/type_system/traits.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/compiler/bytecode_builder.cpp.o -c /home/camelbushe/html/enot/src/runtime/compiler/bytecode_builder.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/compiler/bytecode_builder.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/compiler/bytecode_builder.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/compiler/type_caster.cpp.o -c /home/camelbushe/html/enot/src/runtime/compiler/type_caster.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/compiler/type_caster.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/compiler/type_caster.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/compiler/compiler.cpp.o -c /home/camelbushe/html/enot/src/runtime/compiler/compiler.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/compiler/compiler.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/compiler/compiler.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/semantic_analizer.cpp.o -c /home/camelbushe/html/enot/src/runtime/semantic_analizer.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/semantic_analizer.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/semantic_analizer.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/virtual_machine.cpp.o -c /home/camelbushe/html/enot/src/runtime/virtual_machine.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/virtual_machine.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/virtual_machine.cpp.o"
+},
+{
+  "directory": "/home/camelbushe/html/enot/build-asan",
+  "command": "/usr/bin/c++  -I/home/camelbushe/html/enot/include -fsanitize=address,undefined -g -O1 -std=gnu++23 -o CMakeFiles/enot.dir/src/runtime/visitor.cpp.o -c /home/camelbushe/html/enot/src/runtime/visitor.cpp",
+  "file": "/home/camelbushe/html/enot/src/runtime/visitor.cpp",
+  "output": "CMakeFiles/enot.dir/src/runtime/visitor.cpp.o"
+}
+]

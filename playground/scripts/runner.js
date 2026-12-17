@@ -29,10 +29,8 @@ export class Runner {
             file.content
         );
 
-        let exitCode;
-
         try {
-            exitCode = this.#runtimeModule.callMain(args);
+            return this.#runtimeModule.callMain(args);
         } catch (error) {
             if (error instanceof WebAssembly.Exception) {
                 this.#callOutputListeners(
@@ -40,10 +38,8 @@ export class Runner {
                 );
             }
             this.#callOutputListeners("Unknown error");
-            exitCode = 1;
+            return 1;
         }
-
-        return exitCode;
     }
 
     get runtimeModule() {
