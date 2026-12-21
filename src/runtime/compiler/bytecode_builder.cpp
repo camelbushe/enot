@@ -31,15 +31,12 @@ void BytecodeBuilder::patch_to_current(size_t address) {
 
 void BytecodeBuilder::emit(SystemCall system_call) {
     chunk.bytecode.push_back(static_cast<uint16_t>(system_call));
-    std::cout << "Emit system call on address: " << chunk.bytecode.size() << " vith value" << static_cast<int>(system_call) << '\n';
 }
 
 void BytecodeBuilder::emit(OperationCode operation) {
 	chunk.bytecode.push_back(static_cast<uint16_t>(operation));
-    std::cout << "Emit operation on address: " << chunk.bytecode.size() << " vith value" << static_cast<int>(operation) << '\n';
 }
  
 void BytecodeBuilder::emit(int argument) {
 	chunk.bytecode.push_back(static_cast<uint16_t>(argument));
-    std::cout << "Emit argument on address: " << chunk.bytecode.size() << " vith value" << static_cast<uint16_t>(argument) << '\n';
 }

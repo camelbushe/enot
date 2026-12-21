@@ -56,14 +56,6 @@ void VirtualMachine::execute() {
 			message += std::to_string(static_cast<int>(operation_code));
 
 			printer.note(message);
-
-			std::cout << "Stack state with " << chunk.variables_count << " variables: ";
-			for (int i = 0; i < stack.size(); i++) {
-				std::visit([](const auto& arg) {
-        			std::cout << arg << " ";
-    			}, stack[i]);
-			}
-			std::cout << '\n';
 		}
 
 		switch (operation_code) {
@@ -81,8 +73,6 @@ void VirtualMachine::execute() {
 		break;
 		case OperationCode::LOAD_VARIABLE: {
 			advice();
-			auto index = back_bytecode();
-			std::cout << "LOAD_VARIABLE: index=" << static_cast<int>(index) << ", stack.size()=" << stack.size() << '\n';
 			push_stack(stack[back_bytecode()]);
 			advice();
 		}
@@ -338,9 +328,9 @@ VirtualMachine::VirtualMachine(
 	const VirtualMachineConfiguration& configuration
 ) : 
 	printer(printer),
-	configuration(configuration)
+	configuration(configuration),
+	chunk(chunk)
 {
-	this->chunk = chunk;
 	stack.resize(stack.size() + this->chunk.variables_count);
 
 	std::string bytecode = "Bytecode: ";

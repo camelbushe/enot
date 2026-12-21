@@ -108,7 +108,7 @@ void SemanticAnalizer::expand_scope() {
 void SemanticAnalizer::narrow_scope() {
     for (int i = identifiers.size() - 1; i >= 0; i--) {
 		if (identifiers[i].scope_depth == scope_depth) {
-			identifiers.pop_back();
+            identifiers.erase(identifiers.begin() + i);
 		}
 	}
 
@@ -433,7 +433,6 @@ void SemanticAnalizer::visit(PrimitiveTypeNode* primitive_type_node) {
     std::string_view type_name = primitive_type_node->identifier_token->value;
  
     if (!type_names.contains(type_name)) {
-        std::cout << type_name << std::endl;
         diagnostic_manager.error(
             primitive_type_node->identifier_token->span,
             "Udefined type name"

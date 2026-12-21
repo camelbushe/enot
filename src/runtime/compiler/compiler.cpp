@@ -85,10 +85,10 @@ void Compiler::expand_scope() {
 void Compiler::narrow_scope() {
 	for (int i = variables.size() - 1; i >= 0; i--) {
 		if (variables[i].scope_depth == scope_depth) {
-			variables.pop_back();
+			variables.erase(variables.begin() + i);
 		}
 	}
-	
+
 	scope_depth--;
 }
 
@@ -102,6 +102,7 @@ void Compiler::visit(ProgramNode* program_node) {
 
 void Compiler::visit(BinaryExpressionNode* binary_expression_node) {
 	printer.note("Compiling BinaryExpressionNode");
+
 	binary_expression_node->left_operand->accept(this);
 	binary_expression_node->right_operand->accept(this);
 

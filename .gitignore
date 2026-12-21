@@ -1,5 +1,4 @@
-/build/
-/build-wasm/
 /.vscode/
 /*.sh
 /playground/scripts/runtime/*
+/build*
