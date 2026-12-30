@@ -36,8 +36,10 @@ export class Runner {
                 this.#callOutputListeners(
                     this.#runtimeModule.getExceptionMessage(error)[1]
                 );
+            } else {
+                this.#callOutputListeners("Unknown internal error");
             }
-            this.#callOutputListeners("Unknown error");
+            
             return 1;
         }
     }

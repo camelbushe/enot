@@ -64,7 +64,8 @@ std::unique_ptr<ExpressionNode> Parser::comparison() {
 		TokenType::OPERATOR_GREATER, 
 		TokenType::OPERATOR_LESS, 
 		TokenType::OPERATOR_GREATER_OR_EQUAL, 
-		TokenType::OPERATOR_LESS_OR_EQUAL
+		TokenType::OPERATOR_LESS_OR_EQUAL,
+		TokenType::OPERATOR_IMPLICATION
 	})) {
 		const Token& operator_token = peek(-1);
 		std::unique_ptr<ExpressionNode> right_operand = comparison();

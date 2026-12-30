@@ -31,6 +31,7 @@ enum class TokenType {
 	OPERATOR_OR,
 	OPERATOR_NOT,
 	OPERATOR_IS,
+	OPERATOR_IMPLICATION,
 	
 	OPERATOR_NOT_EQUAL,
 	OPERATOR_GREATER,
@@ -110,6 +111,7 @@ private:
 
 	std::vector<std::pair<std::string_view, TokenType>> matches = {
 		{"+", TokenType::OPERATOR_PLUS},
+		{"->", TokenType::OPERATOR_IMPLICATION},
 		{"-", TokenType::OPERATOR_MINUS},
 		{"*", TokenType::OPERATOR_MULTIPLY},
 		{"/", TokenType::OPERATOR_DIVIDE},

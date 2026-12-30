@@ -165,7 +165,7 @@ std::vector<Token> Lexer::tokenize() {
 			size_t length = 1;
 			while (
 				is_in_text(length) && 
-				is_valid_word_symbol(peek(length))
+				is_valid_word_symbol(peek(length)) || std::isdigit(peek(length))
 			) {
 				length++;
 			}

@@ -106,6 +106,13 @@ void Compiler::visit(BinaryExpressionNode* binary_expression_node) {
 	binary_expression_node->left_operand->accept(this);
 	binary_expression_node->right_operand->accept(this);
 
+	if (binary_expression_node->operation_kind == OperationKind::IMPLICATION) {
+		builder.emit(OperationCode::NOT);
+		builder.emit(OperationCode::AND);
+		builder.emit(OperationCode::NOT);
+		return;
+	}
+
 	OperationCode operation_code;
 
 	switch (binary_expression_node->operation_kind) {
@@ -153,7 +160,7 @@ void Compiler::visit(BinaryExpressionNode* binary_expression_node) {
 		break;
 	case OperationKind::LOGICAL_OR:
 		operation_code = OperationCode::OR;
-		break;
+		break;	
 	}
 
 	builder.emit(operation_code);

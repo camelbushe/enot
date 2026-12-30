@@ -213,6 +213,16 @@ TraitRegistry::TraitRegistry() {
             return std::make_shared<PrimitiveType>(TypeKind::BOOLEAN);
         }
     });
+    binary.register_trait({
+        TokenType::OPERATOR_IMPLICATION,
+        OperationKind::IMPLICATION,
+        [](const TypePointer& a, const TypePointer b) {
+            return a->kind == TypeKind::BOOLEAN && b->kind == TypeKind::BOOLEAN;
+        },
+        [](const TypePointer& a, const TypePointer b) {
+            return std::make_shared<PrimitiveType>(TypeKind::BOOLEAN);
+        }
+    });
 }
 
 template class TraitMap<TypePointer>;

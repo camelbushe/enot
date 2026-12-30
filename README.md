@@ -219,6 +219,7 @@ Note that the same operator can perform different operations depending on its op
 | `!=` | Checks if the operands are identical (`false` if so, `true` otherwise) | Expression of any type | Expression of any type | `boolean` |
 | `and` | Performs logical AND | Expression of type `boolean` | Expression of type `boolean` | `boolean` |
 | `or` | Performs logical OR | Expression of type `boolean` | Expression of type `boolean` | `boolean` |
+| `->` | Performs implication | Expression of type `boolean` | Expression of type `boolean` | `boolean` |
 | `to` | Converts the left operand to the type specified by the right operand according to the type conversion rules. Causes a compile-time error if conversion is not possible | Expression of any type | Data type | Type matching the right operand |
 | `trust` | Forces the compiler to "assume" that the left operand has the type specified by the right operand and returns the left operand. ***Strongly discouraged as it leads to undefined behavior in most cases; added as a joke feature*** | Expression of any type | Data type | Type matching the right operand |
 
@@ -228,7 +229,7 @@ Note that the same operator can perform different operations depending on its op
 3. `^`
 4. `*`, `/`
 5. `is`, `!=`, `>`, `<`, `>=`, `<=`
-6. `and`, `or`
+6. `and`, `or`, `->`
 7. `+`, `-`
 
 Any expression enclosed in `()` has the highest precedence.

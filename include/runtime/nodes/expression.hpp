@@ -27,6 +27,7 @@ enum class OperationKind {
 	LOGICAL_AND,
 	LOGICAL_OR,
 	LOGICAL_NOT,
+	IMPLICATION,
 	NEGATION,
 };
 
