@@ -95,14 +95,13 @@ void DiagnosticManager::emit(Severity severity) {
         switch (diagnostic.severity) {
         case Severity::ERROR:
             printer.error(diagnostic.message);
+            std::exit(1);
             break;
         case Severity::WARNING:
             printer.warning(diagnostic.message);
             break;
         }
     }
-
-    std::exit(1);
 }
 
 bool DiagnosticManager::check_error() {

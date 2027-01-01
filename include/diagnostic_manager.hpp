@@ -10,16 +10,11 @@
 #include "printer.hpp"
 #include "source_manager.hpp"
 
-class Printer;
-class SourceManager;
-struct Span;
-
-
 struct DiagnosticManagerConfiguration {
     bool warn_as_error = false;
     int before_context = 2;
     int max_error_count = 1;
-    int max_warning_count = 1;
+    int max_warning_count = 0;
 };
 
 enum class Severity {
